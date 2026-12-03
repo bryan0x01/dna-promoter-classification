@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/*.parquet
+data/promoters_train.csv
+data/promoters_test.csv
+data/three_mer_features.csv
+results/split_manifest.csv
+results/test_predictions.csv
+results/training_gc.csv
+results/run.log
+BEFORE_SUBMISSION.txt

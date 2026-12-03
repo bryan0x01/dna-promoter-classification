@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "models_reconciled": 6,
+  "test_rows": 9034,
+  "manifest_rows": 36131,
+  "checks": [
+    "prediction thresholds",
+    "confusion counts",
+    "accuracy",
+    "both class F1 scores",
+    "macro-F1",
+    "balanced accuracy",
+    "precision",
+    "recall",
+    "rank-based ROC-AUC",
+    "average precision",
+    "split membership",
+    "validation selection",
+    "local data checksums",
+    "figure presence"
+  ]
+}

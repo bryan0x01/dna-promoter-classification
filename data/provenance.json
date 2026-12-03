@@ -1,0 +1,27 @@
+{
+  "dataset": "katarinagresova/Genomic_Benchmarks_human_nontata_promoters",
+  "revision": "e0003669df0a180c8570ebe091ed91f20fa080ec",
+  "paper": "https://doi.org/10.1186/s12863-023-01123-8",
+  "files": {
+    "train": {
+      "url": "https://huggingface.co/datasets/katarinagresova/Genomic_Benchmarks_human_nontata_promoters/resolve/e0003669df0a180c8570ebe091ed91f20fa080ec/data/train-00000-of-00001-aeb55728756a44ae.parquet",
+      "sha256": "75e934078d6b880464c6a60f2e5ffd5b894204a11f32aac8c9607adcae625afa",
+      "bytes": 3311651
+    },
+    "test": {
+      "url": "https://huggingface.co/datasets/katarinagresova/Genomic_Benchmarks_human_nontata_promoters/resolve/e0003669df0a180c8570ebe091ed91f20fa080ec/data/test-00000-of-00001-d7614d9116c62f44.parquet",
+      "sha256": "baac2b635666547c56c6482d6c7dd53def995cdcc4acca367f980c82d15c9f39",
+      "bytes": 1106146
+    }
+  },
+  "local_csv_files": {
+    "promoters_train.csv": {
+      "rows": 27097,
+      "sha256": "3bec2699c5ec2ab00b7af63616a316c54fd0e5b68f989a49320d9388f6910d9f"
+    },
+    "promoters_test.csv": {
+      "rows": 9034,
+      "sha256": "aab011d7aa457fb7001cd882101c01b98827328e79fc0cb839cc9495f486a48a"
+    }
+  }
+}
